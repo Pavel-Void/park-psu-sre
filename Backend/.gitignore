@@ -43,5 +43,6 @@ out/
 liquibase.properties
 app.jar
 *.jar
+!gradle/wrapper/gradle-wrapper.jar
 
 
